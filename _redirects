@@ -1,0 +1,5 @@
+# Single-page app fallback is NOT enabled by default.
+# For normal static HTML websites, keep this file as-is.
+
+# Example:
+# /old-page /new-page 301

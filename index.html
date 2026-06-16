@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YourBrand | Modern Website</title>
+  <meta name="description" content="A fast, clean, responsive website hosted on Cloudflare Pages." />
+  <meta name="theme-color" content="#080b16" />
+
+  <!-- Change this to your real domain after setup -->
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <meta property="og:title" content="YourBrand | Modern Website" />
+  <meta property="og:description" content="A fast, clean, responsive website hosted on Cloudflare Pages." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="dotGridBg" class="dot-grid-bg" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="Homepage">
+      <span class="logo-mark">Y</span>
+      <span>YourBrand</span>
+    </a>
+
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#features">Features</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Cloudflare Pages Ready</p>
+        <h1>Build a fast, clean website for your domain.</h1>
+        <p class="hero-text">
+          Replace this starter content with your own brand, portfolio, business,
+          or project details. This template is simple, responsive, and deploys
+          directly to Cloudflare Pages.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact">Get Started</a>
+          <a class="btn secondary" href="#features">See Features</a>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Website performance card">
+        <div class="status-row">
+          <span class="pulse"></span>
+          <span>Live on your domain</span>
+        </div>
+        <div class="metric">
+          <span>Performance</span>
+          <strong>Fast</strong>
+        </div>
+        <div class="metric">
+          <span>Hosting</span>
+          <strong>Free</strong>
+        </div>
+        <div class="metric">
+          <span>SSL</span>
+          <strong>Enabled</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">Why this setup works</p>
+        <h2>Good starter structure. No unnecessary complexity.</h2>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Looks clean on desktop, tablet, and mobile without needing a framework.</p>
+        </article>
+        <article class="card">
+          <h3>Fast</h3>
+          <p>Static files load quickly through Cloudflare’s edge network.</p>
+        </article>
+        <article class="card">
+          <h3>Interactive</h3>
+          <p>The animated DotGrid-style background reacts to cursor movement and clicks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="work">
+      <div>
+        <p class="eyebrow">Use it for</p>
+        <h2>Portfolio, business site, project page, or landing page.</h2>
+      </div>
+      <p>
+        This is not bloated. That is the point. First get your domain live,
+        then improve the design section by section.
+      </p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to customize?</h2>
+      <p>Edit this section with your email, social links, or call-to-action.</p>
+      <a class="btn primary" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> YourBrand. All rights reserved.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
